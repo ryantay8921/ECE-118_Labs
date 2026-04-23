@@ -1,0 +1,64 @@
+build/default/production/_ext/2010195215/TemplateFSM.o: \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/TemplateFSM.c \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Configure.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Framework.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Events.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Timers.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_CheckEvents.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_General.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_KeyboardInput.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_LookupTables.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Port.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_PostList.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_PriorTables.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Queue.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_ServiceHeaders.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/TemplateHSM.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/TemplateService.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_TattleTale.h \
+ ES_Configure.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/TemplateFSM.h BOARD.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/roach.h \
+ C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/timers.h
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Configure.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Framework.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Events.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Timers.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_CheckEvents.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_General.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_KeyboardInput.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_LookupTables.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Port.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_PostList.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_PriorTables.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_Queue.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_ServiceHeaders.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/TemplateHSM.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/TemplateService.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/ES_TattleTale.h:
+
+ES_Configure.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/TemplateFSM.h:
+
+BOARD.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/roach.h:
+
+C:/Users/ryctaylo/Desktop/ECE118_Lab0/Lab0_Roach.X/timers.h:
